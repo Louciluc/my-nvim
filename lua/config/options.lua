@@ -20,8 +20,8 @@ vim.opt.scrolloff = 8
 vim.opt.sidescrolloff = 0
 vim.opt.wrap = true
 vim.opt.expandtab = true
-vim.opt.shiftwidth = 2
-vim.opt.tabstop = 2
+vim.opt.shiftwidth = 4
+vim.opt.tabstop = 4
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
 
