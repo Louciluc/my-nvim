@@ -1,0 +1,29 @@
+vim.g.mapleader = " "
+vim.keymap.set("n", "<leader>cd", vim.cmd.Ex)
+
+-- https://www.youtube.com/watch?v=w7i4amO_zaE&list=WL&index=3&t=1118s
+-- move everything highlighted up and down a line
+vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
+vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
+
+-- paste over while preserving paste
+vim.keymap.set("x", "<leader>op", "\"_dP")
+
+-- paste from system clipboard
+vim.keymap.set("n", "<leader>p", "\"+p")
+vim.keymap.set("n", "<leader>P", "\"+P")
+
+-- yank to system clipboard
+vim.keymap.set("n", "<leader>y", "\"+y")
+vim.keymap.set("v", "<leader>y", "\"+y")
+vim.keymap.set("n", "<leader>Y", "\"+Y")
+
+-- delete to void
+vim.keymap.set("n", "<leader>d", "\"+d")
+vim.keymap.set("v", "<leader>d", "\"+d")
+vim.keymap.set("n", "<leader>D", "\"+D")
+vim.keymap.set("n", "<leader>x", "\"+x")
+vim.keymap.set("v", "<leader>x", "\"+x")
+vim.keymap.set("n", "<leader>X", "\"+X")
+
+vim.keymap.set("i", "<C-c>", "<Esc>")
