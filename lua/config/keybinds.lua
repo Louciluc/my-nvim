@@ -27,3 +27,7 @@ vim.keymap.set("v", "<leader>x", "\"+x")
 vim.keymap.set("n", "<leader>X", "\"+X")
 
 vim.keymap.set("i", "<C-c>", "<Esc>")
+
+-- make new line without entering insert mode
+vim.keymap.set("n", "<leader>o", "o<Esc>")
+vim.keymap.set("n", "<leader>O", "O<Esc>")
