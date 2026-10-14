@@ -6,25 +6,25 @@ return {
             -- by default.
             --
             -- Expect a vim motion for area to split
-            ["gs"] = {
+            ["s"] = {
                 pattern = ",",
                 operator_pending = true,
                 interactive = false,
             },
             -- It looks for the best area to split at commas
-            ["gss"] = {
+            ["ss"] = {
                 pattern = ",",
                 operator_pending = false,
                 interactive = false,
             },
             -- It will open INTERACTIVE mode where the split pattern can be specified (somehow)
-            ["gS"] = {
+            ["S"] = {
                 pattern = ",",
                 operator_pending = true,
                 interactive = true,
             },
             -- It will do the INTERACTIVE mode on the best area on this line
-            ["gSS"] = { pattern = ",", operator_pending = false, interactive = true, },
+            ["SS"] = { pattern = ",", operator_pending = false, interactive = true, },
         },
     },
 }
