@@ -31,3 +31,7 @@ vim.keymap.set("i", "<C-c>", "<Esc>")
 -- make new line without entering insert mode
 vim.keymap.set("n", "<leader>o", "o<Esc>")
 vim.keymap.set("n", "<leader>O", "O<Esc>")
+
+-- Git shortcuts
+vim.keymap.set("n", "<leader>ga", ":Git Add .")
+vim.keymap.set("n", "<leader>gc", ":Git Commit")
