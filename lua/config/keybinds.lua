@@ -33,5 +33,5 @@ vim.keymap.set("n", "<leader>o", "o<Esc>")
 vim.keymap.set("n", "<leader>O", "O<Esc>")
 
 -- Git shortcuts
-vim.keymap.set("n", "<leader>ga", ":Git Add .")
-vim.keymap.set("n", "<leader>gc", ":Git Commit")
+vim.keymap.set("n", "<leader>ga", ":Git add .")
+vim.keymap.set("n", "<leader>gc", ":Git commit")
