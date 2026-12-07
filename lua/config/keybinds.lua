@@ -38,6 +38,16 @@ vim.keymap.set("n", "<leader>gA", ":Git add .<CR>")
 vim.keymap.set("n", "<leader>gc", ":Git commit<CR>")
 vim.keymap.set("n", "<leader>gC", ":Git add . | Git commit<CR>")
 vim.keymap.set("n", "<leader>gs", ":Git status")
+vim.keymap.set("n", "<leader>gi", ":!git init")
+vim.keymap.set("n", "<leader>gI", ":!git init ./")
+
+-- Compiler.nvim https://github.com/Zeioth/compiler.nvim
+vim.keymap.set("n", "<F6>", "<cmd>CompilerOpen<cr>", { noremap = true, silent = true })
+vim.keymap.set("n", "<S-F6>",
+     "<cmd>CompilerStop<cr>" -- (Optional, to dispose all tasks before redo)
+  .. "<cmd>CompilerRedo<cr>",
+ { noremap = true, silent = true })
+vim.keymap.set("n", "<S-F7>", "<cmd>CompilerToggleResults<cr>", { noremap = true, silent = true })
 
 -- Hello from the other side
 -- And from hell as well
