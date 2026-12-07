@@ -1,6 +1,9 @@
 vim.g.mapleader = " "
 vim.keymap.set("n", "<leader>cd", vim.cmd.Ex)
 
+-- For comment.nvim keybinds look at lua/plugins/comment.lua
+-- they are specified there
+
 -- https://www.youtube.com/watch?v=w7i4amO_zaE&list=WL&index=3&t=1118s
 -- move everything highlighted up and down a line
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
